@@ -1,14 +1,14 @@
-# Design: what the GII misses in Mexico
+# Design: gender gaps in Mexico's 32 states
 
 Frida Ibarra, December 2026
 
 This is the plan for the analysis, with the changes made along the way and the reason for each. The findings are in [Report.md](Report.md).
 
-## 1. Question
+## 1. Aim
 
-UNDP's Gender Inequality Index (GII) leaves out violence, unpaid care and pay. What do Mexico's own surveys say about them in the 32 states, and can each number be taken at face value?
+UNDP's Gender Inequality Index (GII) leaves out violence, unpaid care and pay. This project measures them in the 32 states with Mexico's own surveys, and checks whether each number can be taken at face value.
 
-**Why the second half matters.** In published reports, Chiapas looks like this:
+**Why the check matters.** In published reports, Chiapas looks like this:
 
 | Indicator | Chiapas | Reads as |
 |---|---|---|
@@ -72,7 +72,7 @@ I made these changes after checking coverage and margins of error, and before ru
 2. **No privacy check by state.** INEGI publishes interview privacy only at national level.
 3. **An extra run without three states.** In Aguascalientes, Morelos and Querétaro, between 36% and 41% of workers do not state their income, against about 14% nationally.
 
-**Can the states be told apart?** At INEGI's 90% confidence level, treating each state and the national figure as separate, which is approximate:
+**Differences between states.** At INEGI's 90% confidence level, treating each state and the national figure as separate, which is approximate:
 
 | Indicator | National | State range | Clearly different |
 |---|---|---|---|

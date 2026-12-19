@@ -1,4 +1,4 @@
-# What does the Gender Inequality Index miss in Mexico?
+# Gender gaps in Mexico's 32 states: violence, unpaid care and pay
 
 Frida Ibarra, December 2026
 
@@ -36,14 +36,14 @@ A negative pay gap means that the median woman earns more per hour than the medi
 
 These are hourly figures. IMCO, a Mexican think tank, reports that women earn 12.8% less than men, but it compares [average monthly income](https://imco.org.mx/wp-content/uploads/2026/07/Anexo-metodologico_Estados-ConLupaDeGenero-2026.pdf) in 2025, and women work fewer paid hours. An hourly gap of 5.1% therefore does not mean that women and men take home similar pay.
 
-## Can a good result be taken at face value?
+## Reading a good result with care
 
 I chose two tests before opening the data files. Both use rank correlations, which run from -1 to 1; with 32 states, only values beyond about 0.35 in either direction stand out from chance. Because I already knew some of the published figures for Chiapas, I required any pattern to hold without it.
 
 | Test | Expected | 32 states | Without Chiapas |
 |---|---|---|---|
-| Is the pay gap smaller where fewer women work? | Positive | 0.19 | 0.11 |
-| Is less violence reported where the care gap is wider? | Negative | 0.32 | 0.45 |
+| Smaller pay gap where fewer women work | Positive | 0.19 | 0.11 |
+| Less violence reported where the care gap is wider | Negative | 0.32 | 0.45 |
 
 ### Pay and labour force participation
 
@@ -61,10 +61,10 @@ The result is fragile. It falls below the threshold when Chiapas is included, an
 
 ## Implications for programmes in Mexico
 
-1. **Add unpaid work to the indicators tracked.** INEGI measures it in every state, and 17 of the 32 differ clearly from the national figure.
-2. **Report the pay gap alongside women's labour force participation.** In Chiapas, about two thirds of women are outside the labour force, and the pay gap does not describe them.
-3. **Do not treat a low violence figure as evidence of success on its own.** Compare it with teen births, care and work in the same state, and ask local organisations whether women can report safely.
-4. **State whether a pay gap is hourly or monthly, and median or mean.** The national figures cited in this report range from 2.1% (hourly mean, my calculation) to 12.8% (monthly mean, IMCO).
+1. Add unpaid work to the indicators tracked. INEGI measures it in every state, and 17 of the 32 differ clearly from the national figure.
+2. Report the pay gap alongside women's labour force participation. In Chiapas, about two thirds of women are outside the labour force, and the pay gap does not describe them.
+3. Do not treat a low violence figure as evidence of success on its own. Compare it with teen births, care and work in the same state, and ask local organisations whether women can report safely.
+4. State whether a pay gap is hourly or monthly, and median or mean. The national figures cited in this report range from 2.1% (hourly mean, my calculation) to 12.8% (monthly mean, IMCO).
 
 ## Data and method
 
