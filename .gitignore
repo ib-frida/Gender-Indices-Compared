@@ -1,0 +1,7 @@
+# Working notes, kept locally
+design_notes.md
+# Includes scores from Equal Measures 2030, whose licence does not allow redistribution
+scoping.md
+
+.ipynb_checkpoints/
+__pycache__/
